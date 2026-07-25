@@ -3,7 +3,7 @@
 Most of my time goes into MyChronicApp (WIP)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,vite,nodejs,lua,cpp,c,git" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,git" />
 </p>
 
 <p align="center">

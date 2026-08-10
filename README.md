@@ -1,6 +1,6 @@
 # I build digital tools for chronic disease management.
 
-Most of my time goes into MyChronicApp (WIP)
+Most of my time goes into ... (WIP)
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,git" />
@@ -14,7 +14,7 @@ Most of my time goes into MyChronicApp (WIP)
 
 ---
 
-## MyChronicApp
+## ...
 
 A comprehensive management platform tailored for the most prevalent chronic conditions. TypeScript and React Native for the mobile experience, Vite keeping the web tooling fast. The parts I actually enjoy working on:
 
